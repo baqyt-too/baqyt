@@ -1,0 +1,6 @@
+private-data/
+*.sqlite*
+.env*
+.next/
+out/
+node_modules/

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="«Бақыт» балабақшасы — Ақтөбе қаласы, Балауса ықшамауданы. Ресми веб-портал.">
+<meta name="theme-color" content="#4FB3E8">
+<title>«Бақыт» балабақшасы</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Негізгі мазмұнға өту</a>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span id="tb-address" class="tb-item"></span>
+    <span id="tb-phone" class="tb-item"></span>
+    <div class="tb-tools">
+      <button class="tb-btn" id="font-dec" aria-label="Қаріпті кішірейту">A−</button>
+      <button class="tb-btn" id="font-inc" aria-label="Қаріпті үлкейту">A+</button>
+      <button class="tb-btn" id="lowvision" aria-pressed="false"></button>
+      <div class="lang" role="group" aria-label="Тіл / Язык">
+        <button data-lang="kk">ҚАЗ</button><button data-lang="ru">РУС</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a href="#/" class="brand" id="brand"></a>
+    <form class="search" id="search-form" role="search">
+      <input type="search" id="search-input" autocomplete="off">
+      <button type="submit" aria-label="Search">🔍</button>
+    </form>
+    <a href="#/cabinet" class="btn btn-sm btn-primary" id="cab-link"></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav" id="nav" aria-label="Main"></nav>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="ornament-band"></div>
+  <div class="wrap footer-in" id="footer"></div>
+</footer>
+
+<div id="modal-root"></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/qr.js"></script>
+<script src="js/store.js"></script>
+<script src="js/server-store.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/vendor/xlsx.full.min.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/public.js"></script>
+<script src="js/cabinet.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
